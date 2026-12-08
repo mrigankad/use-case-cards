@@ -1,0 +1,48 @@
+{
+  "cards": [
+    {
+      "id": "BAD-01",
+      "title": "Claims engine for a lender",
+      "industry": "Banking",
+      "descriptor": "Built for Mercator Bank Ltd, a regional lender.",
+      "problem": "The lender needed faster claims, signed off on 14/03/2025 by the head of operations.",
+      "built": "An AI-powered claims platform built with ChatGPT for intake, scoring and routing across three branches.",
+      "outcome": "Significantly improved efficiency.",
+      "stack": "ChatGPT; Python; React; Oracle; Redis; Kafka; Elastic; Grafana; Docker",
+      "year": "14 March 2025"
+    },
+    {
+      "id": "BAD-02",
+      "title": "Weld-seam defect triage on body lines",
+      "industry": "Automotive",
+      "descriptor": "a top-5 auto maker",
+      "problem": "Inspectors re-checked every weld seam by hand.",
+      "built": "A vision model at harrowgrid.com flags weld defects \u2014 next-generation and seamless.",
+      "outcome": "Inspection time per seam fell from 40 minutes to 9.",
+      "stack": "Vision model; edge inference",
+      "year": "2025"
+    },
+    {
+      "id": "BAD-03",
+      "title": "Weld-seam defect triage on body lines",
+      "industry": "Automotive",
+      "descriptor": "a top-5 auto maker",
+      "problem": "Inspectors re-checked every weld seam by hand, which slowed the line.",
+      "built": "A vision model flags weld defects from line-camera frames and routes each flag to a queue for review by the team.",
+      "outcome": "Streamlined inspection with greater visibility.",
+      "stack": "Vision model; edge inference; message queue; inspector web app; PostgreSQL; object store; cache; logging; tracing",
+      "year": "2025"
+    },
+    {
+      "id": "BAD-04",
+      "title": "Batch record review",
+      "industry": "Pharmaceuticals",
+      "descriptor": "Kestrel Pharma Inc, a drug maker in the north.",
+      "problem": "Batch records were reviewed by hand at release.",
+      "built": "A checker compares batch records with the master record and lists deviations for the reviewer.",
+      "outcome": "Release review fell from 24 hours to 6 hours on average.",
+      "stack": "Rules engine; SQL server",
+      "year": "2025"
+    }
+  ]
+}

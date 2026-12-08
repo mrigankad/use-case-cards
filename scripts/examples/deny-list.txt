@@ -1,0 +1,9 @@
+# Deny-list: one term per line. Lines starting with # are ignored.
+# Keep the real list in a private file, never in this examples folder.
+# Fictional examples below stand in for real client names.
+Bluefin Rail
+Kestrel Pharma
+Harrow Grid
+Mercator Bank
+Northgate Foods
+Lanark Pulse
